@@ -19,20 +19,20 @@ src/
   context/ - CartContext
   pages/ - Home, ProductDetail
 
-## Kaise Chalayen?
+## how to start?
 1. npm install
 2. npm run dev
-3. Browser me kholo: http://localhost:5173
+3. Browser me kholo:https://product-explorer-assignment-project.vercel.app
 
 ## Tech
 React + Vite + React Router
 ## Screenshots
 
-![loading](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (41).png)
-![Home](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (42).png)
-![categories](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (43).png)
-![shirtscategory](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (44).png)
-![skincategory](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (46).png)
-![Cart](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (47).png)
-![deliveryDetail](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (49).png)
-![Checkout](c:\Users\BM\OneDrive\사진\Screenshots\Screenshot (51).png)
+![Loading](./screenshots/loading.png)
+![Home](./screenshots/home-page.png)
+![Categories](./screenshots/categories.png)
+![Shirts Category](./screenshots/shirts-category.png)
+![Skin Category](./screenshots/skin-category.png)
+![Cart](./screenshots/cart-view.png)
+![Delivery Detail](./screenshots/delivery-detail.png)
+![Checkout](./screenshots/checkout.png)
