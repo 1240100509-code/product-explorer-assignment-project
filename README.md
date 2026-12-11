@@ -28,11 +28,11 @@ src/
 React + Vite + React Router
 ## Screenshots
 
-![Loading](./Screenshot (41).png)
-![Home](./Screenshot (42)e.png)
-![Categories](./Screenshot (43).png)
-![ShirtsCategory](./Screenshot (44).png)
-![SkinCategory](./Screenshot (46).png)
-![Cart](./Screenshot (47).png)
-![Delivery Detail](./Screenshot (49).png)
-![Checkout](./Screenshot (51).png)
+![Loading](./Screenshot%20(43).png)
+![Home](./Screenshot%20(44).png)
+![Categories](./Screenshot%20(46).png)
+![ShirtsCategory](./Screenshot%20(47).png)
+![SkinCategory](./Screenshot%20(49).png)
+![Cart](./Screenshot%20(51).png)
+![DeliveryDetail](./Screenshot%20(52).png)
+![Checkout](./Screenshot%20(53).png)
